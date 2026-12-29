@@ -1,5 +1,7 @@
 # Coimbra verisiyle sınıflandırma
 
+**[Canlı demoyu aç](https://coimbra-model-lab.cheekyraven16.chatgpt.site)** · R kurmadan model ve karar eşiği seçerek önceden hesaplanmış sonuçları incele.
+
 [English and reference results](README.md)
 
 Bu R uygulaması, beş modelin hatalarını aynı 116 gözlem üzerinden karşılaştırır. R Shiny arayüzü İngilizcedir. Yalnızca eğitim amaçlıdır. Klinik tanı veya kişisel risk hesabı için kullanılmaz.

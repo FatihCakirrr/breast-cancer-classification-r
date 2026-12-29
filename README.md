@@ -1,5 +1,7 @@
 # Coimbra • Breast cancer classification in R
 
+**[Try the live demo](https://coimbra-model-lab.cheekyraven16.chatgpt.site)** · Explore precomputed scores by model and threshold in your browser. The demo is in Turkish.
+
 [ Türkçe rehber ](README.tr.md) · [Dataset](https://doi.org/10.24432/C52P59) · [Contributing](CONTRIBUTING.md)
 
 Explore how a decision threshold changes false positives and missed cases in a small public dataset. Compare five classifiers on exactly the same held-out records. The Shiny app runs locally, uses the bundled data and accepts no patient uploads.
